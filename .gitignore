@@ -1,0 +1,15 @@
+# Arquivos de Áudio e Dados Locais
+audio_input/
+audio_output/
+
+# Lixo de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Lixo de Compilação do Python
+__pycache__/
+*.pyc
+
+# Lixo de IDEs (Editores de Código)
+.vscode/
+.idea/
